@@ -42,5 +42,9 @@
     * Usual time of departure
   * Interest selection for curating news updates
 
-* Upon every subsequent login, I would like to see the above-mentioned updates on the main screen.
+* Upon every subsequent login, I would like to see the following updates on the main screen:
+  * Daily Note
+  * News
+  * Weather
+  * Commute
 * When I click on Preferences, I would like to be able to update my at-glance preferences.
